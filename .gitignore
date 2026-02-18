@@ -1,0 +1,10 @@
+# Compiled binaries
+PoznBlok
+generate_icon
+
+# App bundle (built from source)
+PoznBlok.app/
+
+# Generated icon files
+PoznBlok.icns
+PoznBlok.iconset/
